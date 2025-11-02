@@ -57,7 +57,7 @@ const Page = () => {
           <div className='w-full h-full'>
             {/* bagian  add items */}
             <button  onClick={() => setAddNew(!addNew)} className='flex  justify-center h-12 w-28 rounded-md bg-slate-200 items-center'>
-              <h1 className='font-bold'>ADD NEW</h1>
+              <h1 className='font-bold'>ADD NEWS</h1>
             </button>
 
             {/* bagian utama */}
